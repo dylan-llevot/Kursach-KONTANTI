@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Запустити «Контакти»",
+      "type": "process",
+      "problemMatcher": [],
+      "args": [
+        "-X",
+        "utf8",
+        "${workspaceFolder}/contacts.py"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated"
+      },
+      "group": {
+        "isDefault": true,
+        "kind": "build"
+      },
+      "command": "C:\\Users\\valorie\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ]
+}
